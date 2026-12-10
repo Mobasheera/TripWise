@@ -374,7 +374,7 @@ The onboarding flow can also capture the user's preferred payment method and UPI
 
 # 🏗️ Architecture
 
-At a high level:
+At high level:
 
 ```text
 ┌───────────────────────────────────────────────────────┐
